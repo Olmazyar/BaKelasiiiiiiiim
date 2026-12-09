@@ -1,0 +1,858 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//DrHejazi//Trial Reels//FA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ریل‌های آزمایشی دکتر حجازی
+X-WR-TIMEZONE:Asia/Tehran
+BEGIN:VTIMEZONE
+TZID:Asia/Tehran
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0330
+TZOFFSETTO:+0330
+TZNAME:+0330
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:hejazi-trial-01@drhejazi.ir
+DTSTAMP:20261209T000000Z
+DTSTART;TZID=Asia/Tehran:20261212T130000
+DTEND;TZID=Asia/Tehran:20261212T133000
+SUMMARY:ریل آزمایشی · پست ۱: جیوه
+DESCRIPTION:انتشار ریل آزمایشی · شنبه ۲۱ آذر سا
+ عت ۱۳:۰۰ به وقت تهران
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:۱۰ دقیقه تا انتشار · پست ۱: جیوه
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hejazi-trial-02@drhejazi.ir
+DTSTAMP:20261209T000000Z
+DTSTART;TZID=Asia/Tehran:20261212T180000
+DTEND;TZID=Asia/Tehran:20261212T183000
+SUMMARY:ریل آزمایشی · پست ۲: بوتاکس
+DESCRIPTION:انتشار ریل آزمایشی · شنبه ۲۱ آذر سا
+ عت ۱۸:۰۰ به وقت تهران
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:۱۰ دقیقه تا انتشار · پست ۲: بوتاکس
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hejazi-trial-03@drhejazi.ir
+DTSTAMP:20261209T000000Z
+DTSTART;TZID=Asia/Tehran:20261213T160000
+DTEND;TZID=Asia/Tehran:20261213T163000
+SUMMARY:ریل آزمایشی · پست ۳: کورتون
+DESCRIPTION:انتشار ریل آزمایشی · یکشنبه ۲۲ آذر 
+ ساعت ۱۶:۰۰ به وقت تهران
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:۱۰ دقیقه تا انتشار · پست ۳: کورتون
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hejazi-trial-04@drhejazi.ir
+DTSTAMP:20261209T000000Z
+DTSTART;TZID=Asia/Tehran:20261213T200000
+DTEND;TZID=Asia/Tehran:20261213T203000
+SUMMARY:ریل آزمایشی · پست ۴: جوش مکانیکی
+DESCRIPTION:انتشار ریل آزمایشی · یکشنبه ۲۲ آذر 
+ ساعت ۲۰:۰۰ به وقت تهران
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:۱۰ دقیقه تا انتشار · پست ۴: جوش مکان
+ یکی
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hejazi-trial-05@drhejazi.ir
+DTSTAMP:20261209T000000Z
+DTSTART;TZID=Asia/Tehran:20261214T130000
+DTEND;TZID=Asia/Tehran:20261214T133000
+SUMMARY:ریل آزمایشی · پست ۵
+DESCRIPTION:انتشار ریل آزمایشی · دوشنبه ۲۳ آذر 
+ ساعت ۱۳:۰۰ به وقت تهران
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:۱۰ دقیقه تا انتشار · پست ۵
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hejazi-trial-06@drhejazi.ir
+DTSTAMP:20261209T000000Z
+DTSTART;TZID=Asia/Tehran:20261214T220000
+DTEND;TZID=Asia/Tehran:20261214T223000
+SUMMARY:ریل آزمایشی · پست ۶
+DESCRIPTION:انتشار ریل آزمایشی · دوشنبه ۲۳ آذر 
+ ساعت ۲۲:۰۰ به وقت تهران
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:۱۰ دقیقه تا انتشار · پست ۶
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hejazi-trial-07@drhejazi.ir
+DTSTAMP:20261209T000000Z
+DTSTART;TZID=Asia/Tehran:20261215T180000
+DTEND;TZID=Asia/Tehran:20261215T183000
+SUMMARY:ریل آزمایشی · پست ۷
+DESCRIPTION:انتشار ریل آزمایشی · سه‌شنبه ۲۴ آذ
+ ر ساعت ۱۸:۰۰ به وقت تهران
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:۱۰ دقیقه تا انتشار · پست ۷
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hejazi-trial-08@drhejazi.ir
+DTSTAMP:20261209T000000Z
+DTSTART;TZID=Asia/Tehran:20261215T220000
+DTEND;TZID=Asia/Tehran:20261215T223000
+SUMMARY:ریل آزمایشی · پست ۸
+DESCRIPTION:انتشار ریل آزمایشی · سه‌شنبه ۲۴ آذ
+ ر ساعت ۲۲:۰۰ به وقت تهران
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:۱۰ دقیقه تا انتشار · پست ۸
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hejazi-trial-09@drhejazi.ir
+DTSTAMP:20261209T000000Z
+DTSTART;TZID=Asia/Tehran:20261216T130000
+DTEND;TZID=Asia/Tehran:20261216T133000
+SUMMARY:ریل آزمایشی · پست ۹
+DESCRIPTION:انتشار ریل آزمایشی · چهارشنبه ۲۵ آ
+ ذر ساعت ۱۳:۰۰ به وقت تهران
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:۱۰ دقیقه تا انتشار · پست ۹
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hejazi-trial-10@drhejazi.ir
+DTSTAMP:20261209T000000Z
+DTSTART;TZID=Asia/Tehran:20261216T200000
+DTEND;TZID=Asia/Tehran:20261216T203000
+SUMMARY:ریل آزمایشی · پست ۱۰
+DESCRIPTION:انتشار ریل آزمایشی · چهارشنبه ۲۵ آ
+ ذر ساعت ۲۰:۰۰ به وقت تهران
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:۱۰ دقیقه تا انتشار · پست ۱۰
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hejazi-trial-11@drhejazi.ir
+DTSTAMP:20261209T000000Z
+DTSTART;TZID=Asia/Tehran:20261217T160000
+DTEND;TZID=Asia/Tehran:20261217T163000
+SUMMARY:ریل آزمایشی · پست ۱۱
+DESCRIPTION:انتشار ریل آزمایشی · پنجشنبه ۲۶ آذ
+ ر ساعت ۱۶:۰۰ به وقت تهران
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:۱۰ دقیقه تا انتشار · پست ۱۱
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hejazi-trial-12@drhejazi.ir
+DTSTAMP:20261209T000000Z
+DTSTART;TZID=Asia/Tehran:20261217T220000
+DTEND;TZID=Asia/Tehran:20261217T223000
+SUMMARY:ریل آزمایشی · پست ۱۲
+DESCRIPTION:انتشار ریل آزمایشی · پنجشنبه ۲۶ آذ
+ ر ساعت ۲۲:۰۰ به وقت تهران
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:۱۰ دقیقه تا انتشار · پست ۱۲
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hejazi-trial-13@drhejazi.ir
+DTSTAMP:20261209T000000Z
+DTSTART;TZID=Asia/Tehran:20261218T130000
+DTEND;TZID=Asia/Tehran:20261218T133000
+SUMMARY:ریل آزمایشی · پست ۱۳
+DESCRIPTION:انتشار ریل آزمایشی · جمعه ۲۷ آذر سا
+ عت ۱۳:۰۰ به وقت تهران
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:۱۰ دقیقه تا انتشار · پست ۱۳
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hejazi-trial-14@drhejazi.ir
+DTSTAMP:20261209T000000Z
+DTSTART;TZID=Asia/Tehran:20261218T180000
+DTEND;TZID=Asia/Tehran:20261218T183000
+SUMMARY:ریل آزمایشی · پست ۱۴
+DESCRIPTION:انتشار ریل آزمایشی · جمعه ۲۷ آذر سا
+ عت ۱۸:۰۰ به وقت تهران
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:۱۰ دقیقه تا انتشار · پست ۱۴
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hejazi-trial-15@drhejazi.ir
+DTSTAMP:20261209T000000Z
+DTSTART;TZID=Asia/Tehran:20261219T160000
+DTEND;TZID=Asia/Tehran:20261219T163000
+SUMMARY:ریل آزمایشی · پست ۱۵
+DESCRIPTION:انتشار ریل آزمایشی · شنبه ۲۸ آذر سا
+ عت ۱۶:۰۰ به وقت تهران
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:۱۰ دقیقه تا انتشار · پست ۱۵
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hejazi-trial-16@drhejazi.ir
+DTSTAMP:20261209T000000Z
+DTSTART;TZID=Asia/Tehran:20261219T200000
+DTEND;TZID=Asia/Tehran:20261219T203000
+SUMMARY:ریل آزمایشی · پست ۱۶
+DESCRIPTION:انتشار ریل آزمایشی · شنبه ۲۸ آذر سا
+ عت ۲۰:۰۰ به وقت تهران
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:۱۰ دقیقه تا انتشار · پست ۱۶
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hejazi-trial-17@drhejazi.ir
+DTSTAMP:20261209T000000Z
+DTSTART;TZID=Asia/Tehran:20261220T130000
+DTEND;TZID=Asia/Tehran:20261220T133000
+SUMMARY:ریل آزمایشی · پست ۱۷
+DESCRIPTION:انتشار ریل آزمایشی · یکشنبه ۲۹ آذر 
+ ساعت ۱۳:۰۰ به وقت تهران
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:۱۰ دقیقه تا انتشار · پست ۱۷
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hejazi-trial-18@drhejazi.ir
+DTSTAMP:20261209T000000Z
+DTSTART;TZID=Asia/Tehran:20261220T220000
+DTEND;TZID=Asia/Tehran:20261220T223000
+SUMMARY:ریل آزمایشی · پست ۱۸
+DESCRIPTION:انتشار ریل آزمایشی · یکشنبه ۲۹ آذر 
+ ساعت ۲۲:۰۰ به وقت تهران
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:۱۰ دقیقه تا انتشار · پست ۱۸
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hejazi-trial-19@drhejazi.ir
+DTSTAMP:20261209T000000Z
+DTSTART;TZID=Asia/Tehran:20261221T180000
+DTEND;TZID=Asia/Tehran:20261221T183000
+SUMMARY:ریل آزمایشی · پست ۱۹
+DESCRIPTION:انتشار ریل آزمایشی · دوشنبه ۳۰ آذر 
+ ساعت ۱۸:۰۰ به وقت تهران
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:۱۰ دقیقه تا انتشار · پست ۱۹
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hejazi-trial-20@drhejazi.ir
+DTSTAMP:20261209T000000Z
+DTSTART;TZID=Asia/Tehran:20261221T220000
+DTEND;TZID=Asia/Tehran:20261221T223000
+SUMMARY:ریل آزمایشی · پست ۲۰
+DESCRIPTION:انتشار ریل آزمایشی · دوشنبه ۳۰ آذر 
+ ساعت ۲۲:۰۰ به وقت تهران
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:۱۰ دقیقه تا انتشار · پست ۲۰
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hejazi-trial-21@drhejazi.ir
+DTSTAMP:20261209T000000Z
+DTSTART;TZID=Asia/Tehran:20261222T130000
+DTEND;TZID=Asia/Tehran:20261222T133000
+SUMMARY:ریل آزمایشی · پست ۲۱
+DESCRIPTION:انتشار ریل آزمایشی · سه‌شنبه ۱ دی 
+ ساعت ۱۳:۰۰ به وقت تهران
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:۱۰ دقیقه تا انتشار · پست ۲۱
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hejazi-trial-22@drhejazi.ir
+DTSTAMP:20261209T000000Z
+DTSTART;TZID=Asia/Tehran:20261222T200000
+DTEND;TZID=Asia/Tehran:20261222T203000
+SUMMARY:ریل آزمایشی · پست ۲۲
+DESCRIPTION:انتشار ریل آزمایشی · سه‌شنبه ۱ دی 
+ ساعت ۲۰:۰۰ به وقت تهران
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:۱۰ دقیقه تا انتشار · پست ۲۲
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hejazi-trial-23@drhejazi.ir
+DTSTAMP:20261209T000000Z
+DTSTART;TZID=Asia/Tehran:20261223T160000
+DTEND;TZID=Asia/Tehran:20261223T163000
+SUMMARY:ریل آزمایشی · پست ۲۳
+DESCRIPTION:انتشار ریل آزمایشی · چهارشنبه ۲ دی 
+ ساعت ۱۶:۰۰ به وقت تهران
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:۱۰ دقیقه تا انتشار · پست ۲۳
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hejazi-trial-24@drhejazi.ir
+DTSTAMP:20261209T000000Z
+DTSTART;TZID=Asia/Tehran:20261223T220000
+DTEND;TZID=Asia/Tehran:20261223T223000
+SUMMARY:ریل آزمایشی · پست ۲۴
+DESCRIPTION:انتشار ریل آزمایشی · چهارشنبه ۲ دی 
+ ساعت ۲۲:۰۰ به وقت تهران
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:۱۰ دقیقه تا انتشار · پست ۲۴
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hejazi-trial-25@drhejazi.ir
+DTSTAMP:20261209T000000Z
+DTSTART;TZID=Asia/Tehran:20261224T130000
+DTEND;TZID=Asia/Tehran:20261224T133000
+SUMMARY:ریل آزمایشی · پست ۲۵
+DESCRIPTION:انتشار ریل آزمایشی · پنجشنبه ۳ دی س
+ اعت ۱۳:۰۰ به وقت تهران
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:۱۰ دقیقه تا انتشار · پست ۲۵
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hejazi-trial-26@drhejazi.ir
+DTSTAMP:20261209T000000Z
+DTSTART;TZID=Asia/Tehran:20261224T180000
+DTEND;TZID=Asia/Tehran:20261224T183000
+SUMMARY:ریل آزمایشی · پست ۲۶
+DESCRIPTION:انتشار ریل آزمایشی · پنجشنبه ۳ دی س
+ اعت ۱۸:۰۰ به وقت تهران
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:۱۰ دقیقه تا انتشار · پست ۲۶
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hejazi-trial-27@drhejazi.ir
+DTSTAMP:20261209T000000Z
+DTSTART;TZID=Asia/Tehran:20261225T160000
+DTEND;TZID=Asia/Tehran:20261225T163000
+SUMMARY:ریل آزمایشی · پست ۲۷
+DESCRIPTION:انتشار ریل آزمایشی · جمعه ۴ دی ساعت
+  ۱۶:۰۰ به وقت تهران
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:۱۰ دقیقه تا انتشار · پست ۲۷
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hejazi-trial-28@drhejazi.ir
+DTSTAMP:20261209T000000Z
+DTSTART;TZID=Asia/Tehran:20261225T200000
+DTEND;TZID=Asia/Tehran:20261225T203000
+SUMMARY:ریل آزمایشی · پست ۲۸
+DESCRIPTION:انتشار ریل آزمایشی · جمعه ۴ دی ساعت
+  ۲۰:۰۰ به وقت تهران
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:۱۰ دقیقه تا انتشار · پست ۲۸
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hejazi-trial-29@drhejazi.ir
+DTSTAMP:20261209T000000Z
+DTSTART;TZID=Asia/Tehran:20261226T130000
+DTEND;TZID=Asia/Tehran:20261226T133000
+SUMMARY:ریل آزمایشی · پست ۲۹
+DESCRIPTION:انتشار ریل آزمایشی · شنبه ۵ دی ساعت
+  ۱۳:۰۰ به وقت تهران
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:۱۰ دقیقه تا انتشار · پست ۲۹
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hejazi-trial-30@drhejazi.ir
+DTSTAMP:20261209T000000Z
+DTSTART;TZID=Asia/Tehran:20261226T220000
+DTEND;TZID=Asia/Tehran:20261226T223000
+SUMMARY:ریل آزمایشی · پست ۳۰
+DESCRIPTION:انتشار ریل آزمایشی · شنبه ۵ دی ساعت
+  ۲۲:۰۰ به وقت تهران
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:۱۰ دقیقه تا انتشار · پست ۳۰
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hejazi-trial-31@drhejazi.ir
+DTSTAMP:20261209T000000Z
+DTSTART;TZID=Asia/Tehran:20261227T180000
+DTEND;TZID=Asia/Tehran:20261227T183000
+SUMMARY:ریل آزمایشی · پست ۳۱
+DESCRIPTION:انتشار ریل آزمایشی · یکشنبه ۶ دی سا
+ عت ۱۸:۰۰ به وقت تهران
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:۱۰ دقیقه تا انتشار · پست ۳۱
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hejazi-trial-32@drhejazi.ir
+DTSTAMP:20261209T000000Z
+DTSTART;TZID=Asia/Tehran:20261227T220000
+DTEND;TZID=Asia/Tehran:20261227T223000
+SUMMARY:ریل آزمایشی · پست ۳۲
+DESCRIPTION:انتشار ریل آزمایشی · یکشنبه ۶ دی سا
+ عت ۲۲:۰۰ به وقت تهران
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:۱۰ دقیقه تا انتشار · پست ۳۲
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hejazi-trial-33@drhejazi.ir
+DTSTAMP:20261209T000000Z
+DTSTART;TZID=Asia/Tehran:20261228T130000
+DTEND;TZID=Asia/Tehran:20261228T133000
+SUMMARY:ریل آزمایشی · پست ۳۳
+DESCRIPTION:انتشار ریل آزمایشی · دوشنبه ۷ دی سا
+ عت ۱۳:۰۰ به وقت تهران
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:۱۰ دقیقه تا انتشار · پست ۳۳
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hejazi-trial-34@drhejazi.ir
+DTSTAMP:20261209T000000Z
+DTSTART;TZID=Asia/Tehran:20261228T200000
+DTEND;TZID=Asia/Tehran:20261228T203000
+SUMMARY:ریل آزمایشی · پست ۳۴
+DESCRIPTION:انتشار ریل آزمایشی · دوشنبه ۷ دی سا
+ عت ۲۰:۰۰ به وقت تهران
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:۱۰ دقیقه تا انتشار · پست ۳۴
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hejazi-trial-35@drhejazi.ir
+DTSTAMP:20261209T000000Z
+DTSTART;TZID=Asia/Tehran:20261229T160000
+DTEND;TZID=Asia/Tehran:20261229T163000
+SUMMARY:ریل آزمایشی · پست ۳۵
+DESCRIPTION:انتشار ریل آزمایشی · سه‌شنبه ۸ دی 
+ ساعت ۱۶:۰۰ به وقت تهران
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:۱۰ دقیقه تا انتشار · پست ۳۵
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hejazi-trial-36@drhejazi.ir
+DTSTAMP:20261209T000000Z
+DTSTART;TZID=Asia/Tehran:20261229T220000
+DTEND;TZID=Asia/Tehran:20261229T223000
+SUMMARY:ریل آزمایشی · پست ۳۶
+DESCRIPTION:انتشار ریل آزمایشی · سه‌شنبه ۸ دی 
+ ساعت ۲۲:۰۰ به وقت تهران
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:۱۰ دقیقه تا انتشار · پست ۳۶
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hejazi-trial-37@drhejazi.ir
+DTSTAMP:20261209T000000Z
+DTSTART;TZID=Asia/Tehran:20261230T130000
+DTEND;TZID=Asia/Tehran:20261230T133000
+SUMMARY:ریل آزمایشی · پست ۳۷
+DESCRIPTION:انتشار ریل آزمایشی · چهارشنبه ۹ دی 
+ ساعت ۱۳:۰۰ به وقت تهران
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:۱۰ دقیقه تا انتشار · پست ۳۷
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hejazi-trial-38@drhejazi.ir
+DTSTAMP:20261209T000000Z
+DTSTART;TZID=Asia/Tehran:20261230T180000
+DTEND;TZID=Asia/Tehran:20261230T183000
+SUMMARY:ریل آزمایشی · پست ۳۸
+DESCRIPTION:انتشار ریل آزمایشی · چهارشنبه ۹ دی 
+ ساعت ۱۸:۰۰ به وقت تهران
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:۱۰ دقیقه تا انتشار · پست ۳۸
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hejazi-trial-39@drhejazi.ir
+DTSTAMP:20261209T000000Z
+DTSTART;TZID=Asia/Tehran:20261231T160000
+DTEND;TZID=Asia/Tehran:20261231T163000
+SUMMARY:ریل آزمایشی · پست ۳۹
+DESCRIPTION:انتشار ریل آزمایشی · پنجشنبه ۱۰ دی 
+ ساعت ۱۶:۰۰ به وقت تهران
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:۱۰ دقیقه تا انتشار · پست ۳۹
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hejazi-trial-40@drhejazi.ir
+DTSTAMP:20261209T000000Z
+DTSTART;TZID=Asia/Tehran:20261231T200000
+DTEND;TZID=Asia/Tehran:20261231T203000
+SUMMARY:ریل آزمایشی · پست ۴۰
+DESCRIPTION:انتشار ریل آزمایشی · پنجشنبه ۱۰ دی 
+ ساعت ۲۰:۰۰ به وقت تهران
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:۱۰ دقیقه تا انتشار · پست ۴۰
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hejazi-trial-41@drhejazi.ir
+DTSTAMP:20261209T000000Z
+DTSTART;TZID=Asia/Tehran:20270101T130000
+DTEND;TZID=Asia/Tehran:20270101T133000
+SUMMARY:ریل آزمایشی · پست ۴۱
+DESCRIPTION:انتشار ریل آزمایشی · جمعه ۱۱ دی ساع
+ ت ۱۳:۰۰ به وقت تهران
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:۱۰ دقیقه تا انتشار · پست ۴۱
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hejazi-trial-42@drhejazi.ir
+DTSTAMP:20261209T000000Z
+DTSTART;TZID=Asia/Tehran:20270101T220000
+DTEND;TZID=Asia/Tehran:20270101T223000
+SUMMARY:ریل آزمایشی · پست ۴۲
+DESCRIPTION:انتشار ریل آزمایشی · جمعه ۱۱ دی ساع
+ ت ۲۲:۰۰ به وقت تهران
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:۱۰ دقیقه تا انتشار · پست ۴۲
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hejazi-trial-43@drhejazi.ir
+DTSTAMP:20261209T000000Z
+DTSTART;TZID=Asia/Tehran:20270102T180000
+DTEND;TZID=Asia/Tehran:20270102T183000
+SUMMARY:ریل آزمایشی · پست ۴۳
+DESCRIPTION:انتشار ریل آزمایشی · شنبه ۱۲ دی ساع
+ ت ۱۸:۰۰ به وقت تهران
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:۱۰ دقیقه تا انتشار · پست ۴۳
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hejazi-trial-44@drhejazi.ir
+DTSTAMP:20261209T000000Z
+DTSTART;TZID=Asia/Tehran:20270102T220000
+DTEND;TZID=Asia/Tehran:20270102T223000
+SUMMARY:ریل آزمایشی · پست ۴۴
+DESCRIPTION:انتشار ریل آزمایشی · شنبه ۱۲ دی ساع
+ ت ۲۲:۰۰ به وقت تهران
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:۱۰ دقیقه تا انتشار · پست ۴۴
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hejazi-trial-45@drhejazi.ir
+DTSTAMP:20261209T000000Z
+DTSTART;TZID=Asia/Tehran:20270103T130000
+DTEND;TZID=Asia/Tehran:20270103T133000
+SUMMARY:ریل آزمایشی · پست ۴۵
+DESCRIPTION:انتشار ریل آزمایشی · یکشنبه ۱۳ دی س
+ اعت ۱۳:۰۰ به وقت تهران
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:۱۰ دقیقه تا انتشار · پست ۴۵
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hejazi-trial-46@drhejazi.ir
+DTSTAMP:20261209T000000Z
+DTSTART;TZID=Asia/Tehran:20270103T200000
+DTEND;TZID=Asia/Tehran:20270103T203000
+SUMMARY:ریل آزمایشی · پست ۴۶
+DESCRIPTION:انتشار ریل آزمایشی · یکشنبه ۱۳ دی س
+ اعت ۲۰:۰۰ به وقت تهران
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:۱۰ دقیقه تا انتشار · پست ۴۶
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hejazi-trial-47@drhejazi.ir
+DTSTAMP:20261209T000000Z
+DTSTART;TZID=Asia/Tehran:20270104T160000
+DTEND;TZID=Asia/Tehran:20270104T163000
+SUMMARY:ریل آزمایشی · پست ۴۷
+DESCRIPTION:انتشار ریل آزمایشی · دوشنبه ۱۴ دی س
+ اعت ۱۶:۰۰ به وقت تهران
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:۱۰ دقیقه تا انتشار · پست ۴۷
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hejazi-trial-48@drhejazi.ir
+DTSTAMP:20261209T000000Z
+DTSTART;TZID=Asia/Tehran:20270104T220000
+DTEND;TZID=Asia/Tehran:20270104T223000
+SUMMARY:ریل آزمایشی · پست ۴۸
+DESCRIPTION:انتشار ریل آزمایشی · دوشنبه ۱۴ دی س
+ اعت ۲۲:۰۰ به وقت تهران
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:۱۰ دقیقه تا انتشار · پست ۴۸
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hejazi-trial-49@drhejazi.ir
+DTSTAMP:20261209T000000Z
+DTSTART;TZID=Asia/Tehran:20270105T130000
+DTEND;TZID=Asia/Tehran:20270105T133000
+SUMMARY:ریل آزمایشی · پست ۴۹
+DESCRIPTION:انتشار ریل آزمایشی · سه‌شنبه ۱۵ دی
+  ساعت ۱۳:۰۰ به وقت تهران
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:۱۰ دقیقه تا انتشار · پست ۴۹
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hejazi-trial-50@drhejazi.ir
+DTSTAMP:20261209T000000Z
+DTSTART;TZID=Asia/Tehran:20270105T180000
+DTEND;TZID=Asia/Tehran:20270105T183000
+SUMMARY:ریل آزمایشی · پست ۵۰
+DESCRIPTION:انتشار ریل آزمایشی · سه‌شنبه ۱۵ دی
+  ساعت ۱۸:۰۰ به وقت تهران
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:۱۰ دقیقه تا انتشار · پست ۵۰
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hejazi-trial-51@drhejazi.ir
+DTSTAMP:20261209T000000Z
+DTSTART;TZID=Asia/Tehran:20270106T160000
+DTEND;TZID=Asia/Tehran:20270106T163000
+SUMMARY:ریل آزمایشی · پست ۵۱
+DESCRIPTION:انتشار ریل آزمایشی · چهارشنبه ۱۶ د
+ ی ساعت ۱۶:۰۰ به وقت تهران
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:۱۰ دقیقه تا انتشار · پست ۵۱
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hejazi-trial-52@drhejazi.ir
+DTSTAMP:20261209T000000Z
+DTSTART;TZID=Asia/Tehran:20270106T200000
+DTEND;TZID=Asia/Tehran:20270106T203000
+SUMMARY:ریل آزمایشی · پست ۵۲
+DESCRIPTION:انتشار ریل آزمایشی · چهارشنبه ۱۶ د
+ ی ساعت ۲۰:۰۰ به وقت تهران
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:۱۰ دقیقه تا انتشار · پست ۵۲
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hejazi-trial-53@drhejazi.ir
+DTSTAMP:20261209T000000Z
+DTSTART;TZID=Asia/Tehran:20270107T130000
+DTEND;TZID=Asia/Tehran:20270107T133000
+SUMMARY:ریل آزمایشی · پست ۵۳
+DESCRIPTION:انتشار ریل آزمایشی · پنجشنبه ۱۷ دی 
+ ساعت ۱۳:۰۰ به وقت تهران
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:۱۰ دقیقه تا انتشار · پست ۵۳
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hejazi-trial-54@drhejazi.ir
+DTSTAMP:20261209T000000Z
+DTSTART;TZID=Asia/Tehran:20270107T220000
+DTEND;TZID=Asia/Tehran:20270107T223000
+SUMMARY:ریل آزمایشی · پست ۵۴
+DESCRIPTION:انتشار ریل آزمایشی · پنجشنبه ۱۷ دی 
+ ساعت ۲۲:۰۰ به وقت تهران
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:۱۰ دقیقه تا انتشار · پست ۵۴
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hejazi-trial-55@drhejazi.ir
+DTSTAMP:20261209T000000Z
+DTSTART;TZID=Asia/Tehran:20270108T180000
+DTEND;TZID=Asia/Tehran:20270108T183000
+SUMMARY:ریل آزمایشی · پست ۵۵
+DESCRIPTION:انتشار ریل آزمایشی · جمعه ۱۸ دی ساع
+ ت ۱۸:۰۰ به وقت تهران
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:۱۰ دقیقه تا انتشار · پست ۵۵
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hejazi-trial-56@drhejazi.ir
+DTSTAMP:20261209T000000Z
+DTSTART;TZID=Asia/Tehran:20270108T220000
+DTEND;TZID=Asia/Tehran:20270108T223000
+SUMMARY:ریل آزمایشی · پست ۵۶
+DESCRIPTION:انتشار ریل آزمایشی · جمعه ۱۸ دی ساع
+ ت ۲۲:۰۰ به وقت تهران
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:۱۰ دقیقه تا انتشار · پست ۵۶
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hejazi-trial-57@drhejazi.ir
+DTSTAMP:20261209T000000Z
+DTSTART;TZID=Asia/Tehran:20270109T130000
+DTEND;TZID=Asia/Tehran:20270109T133000
+SUMMARY:ریل آزمایشی · پست ۵۷
+DESCRIPTION:انتشار ریل آزمایشی · شنبه ۱۹ دی ساع
+ ت ۱۳:۰۰ به وقت تهران
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:۱۰ دقیقه تا انتشار · پست ۵۷
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hejazi-trial-58@drhejazi.ir
+DTSTAMP:20261209T000000Z
+DTSTART;TZID=Asia/Tehran:20270109T200000
+DTEND;TZID=Asia/Tehran:20270109T203000
+SUMMARY:ریل آزمایشی · پست ۵۸
+DESCRIPTION:انتشار ریل آزمایشی · شنبه ۱۹ دی ساع
+ ت ۲۰:۰۰ به وقت تهران
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:۱۰ دقیقه تا انتشار · پست ۵۸
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hejazi-trial-59@drhejazi.ir
+DTSTAMP:20261209T000000Z
+DTSTART;TZID=Asia/Tehran:20270110T160000
+DTEND;TZID=Asia/Tehran:20270110T163000
+SUMMARY:ریل آزمایشی · پست ۵۹
+DESCRIPTION:انتشار ریل آزمایشی · یکشنبه ۲۰ دی س
+ اعت ۱۶:۰۰ به وقت تهران
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:۱۰ دقیقه تا انتشار · پست ۵۹
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hejazi-trial-60@drhejazi.ir
+DTSTAMP:20261209T000000Z
+DTSTART;TZID=Asia/Tehran:20270110T220000
+DTEND;TZID=Asia/Tehran:20270110T223000
+SUMMARY:ریل آزمایشی · پست ۶۰
+DESCRIPTION:انتشار ریل آزمایشی · یکشنبه ۲۰ دی س
+ اعت ۲۲:۰۰ به وقت تهران
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:۱۰ دقیقه تا انتشار · پست ۶۰
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+END:VCALENDAR
