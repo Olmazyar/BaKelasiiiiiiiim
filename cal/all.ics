@@ -105,12 +105,13 @@ UID:hejazi-trial-07@drhejazi.ir
 DTSTAMP:20261209T000000Z
 DTSTART;TZID=Asia/Tehran:20261215T180000
 DTEND;TZID=Asia/Tehran:20261215T183000
-SUMMARY:ریل آزمایشی · پست ۷
+SUMMARY:ریل آزمایشی · پست ۷: اگزمای دست
 DESCRIPTION:انتشار ریل آزمایشی · سه‌شنبه ۲۴ آذ
  ر ساعت ۱۸:۰۰ به وقت تهران
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:۱۰ دقیقه تا انتشار · پست ۷
+DESCRIPTION:۱۰ دقیقه تا انتشار · پست ۷: اگزمای د
+ ست
 TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
