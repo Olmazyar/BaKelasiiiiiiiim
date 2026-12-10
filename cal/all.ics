@@ -76,12 +76,13 @@ UID:hejazi-trial-05@drhejazi.ir
 DTSTAMP:20261209T000000Z
 DTSTART;TZID=Asia/Tehran:20261214T130000
 DTEND;TZID=Asia/Tehran:20261214T133000
-SUMMARY:ریل آزمایشی · پست ۵
+SUMMARY:ریل آزمایشی · پست ۵: لیزر و موی بیشتر
 DESCRIPTION:انتشار ریل آزمایشی · دوشنبه ۲۳ آذر 
  ساعت ۱۳:۰۰ به وقت تهران
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:۱۰ دقیقه تا انتشار · پست ۵
+DESCRIPTION:۱۰ دقیقه تا انتشار · پست ۵: لیزر و م
+ وی بیشتر
 TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
