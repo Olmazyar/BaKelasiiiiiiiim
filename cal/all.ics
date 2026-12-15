@@ -135,12 +135,13 @@ UID:hejazi-trial-09@drhejazi.ir
 DTSTAMP:20261209T000000Z
 DTSTART;TZID=Asia/Tehran:20261216T130000
 DTEND;TZID=Asia/Tehran:20261216T133000
-SUMMARY:ریل آزمایشی · پست ۹
+SUMMARY:ریل آزمایشی · پست ۹: سیاهی دور چشم
 DESCRIPTION:انتشار ریل آزمایشی · چهارشنبه ۲۵ آ
  ذر ساعت ۱۳:۰۰ به وقت تهران
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:۱۰ دقیقه تا انتشار · پست ۹
+DESCRIPTION:۱۰ دقیقه تا انتشار · پست ۹: سیاهی دو
+ ر چشم
 TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
@@ -179,12 +180,14 @@ UID:hejazi-trial-12@drhejazi.ir
 DTSTAMP:20261209T000000Z
 DTSTART;TZID=Asia/Tehran:20261217T220000
 DTEND;TZID=Asia/Tehran:20261217T223000
-SUMMARY:ریل آزمایشی · پست ۱۲
+SUMMARY:ریل آزمایشی · پست ۱۲: پوسته‌ی کنار بی
+ نی
 DESCRIPTION:انتشار ریل آزمایشی · پنجشنبه ۲۶ آذ
  ر ساعت ۲۲:۰۰ به وقت تهران
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:۱۰ دقیقه تا انتشار · پست ۱۲
+DESCRIPTION:۱۰ دقیقه تا انتشار · پست ۱۲: پوسته‌
+ ی کنار بینی
 TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
