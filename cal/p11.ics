@@ -19,12 +19,13 @@ UID:hejazi-trial-11@drhejazi.ir
 DTSTAMP:20261209T000000Z
 DTSTART;TZID=Asia/Tehran:20261217T160000
 DTEND;TZID=Asia/Tehran:20261217T163000
-SUMMARY:ریل آزمایشی · پست ۱۱
+SUMMARY:ریل آزمایشی · پست ۱۱: پولیپ و کم‌خونی
 DESCRIPTION:انتشار ریل آزمایشی · پنجشنبه ۲۶ آذ
  ر ساعت ۱۶:۰۰ به وقت تهران
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:۱۰ دقیقه تا انتشار · پست ۱۱
+DESCRIPTION:۱۰ دقیقه تا انتشار · پست ۱۱: پولیپ و
+  کم‌خونی
 TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
