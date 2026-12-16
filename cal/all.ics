@@ -195,12 +195,13 @@ UID:hejazi-trial-13@drhejazi.ir
 DTSTAMP:20261209T000000Z
 DTSTART;TZID=Asia/Tehran:20261218T130000
 DTEND;TZID=Asia/Tehran:20261218T133000
-SUMMARY:ریل آزمایشی · پست ۱۳
+SUMMARY:ریل آزمایشی · پست ۱۳: اشواگاندا
 DESCRIPTION:انتشار ریل آزمایشی · جمعه ۲۷ آذر سا
  عت ۱۳:۰۰ به وقت تهران
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:۱۰ دقیقه تا انتشار · پست ۱۳
+DESCRIPTION:۱۰ دقیقه تا انتشار · پست ۱۳: اشواگا
+ ندا
 TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
