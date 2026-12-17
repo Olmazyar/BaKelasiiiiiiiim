@@ -210,12 +210,13 @@ UID:hejazi-trial-14@drhejazi.ir
 DTSTAMP:20261209T000000Z
 DTSTART;TZID=Asia/Tehran:20261218T180000
 DTEND;TZID=Asia/Tehran:20261218T183000
-SUMMARY:ریل آزمایشی · پست ۱۴
+SUMMARY:ریل آزمایشی · پست ۱۴: زخم پای دیابتی
 DESCRIPTION:انتشار ریل آزمایشی · جمعه ۲۷ آذر سا
  عت ۱۸:۰۰ به وقت تهران
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:۱۰ دقیقه تا انتشار · پست ۱۴
+DESCRIPTION:۱۰ دقیقه تا انتشار · پست ۱۴: زخم پای
+  دیابتی
 TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
