@@ -19,12 +19,12 @@ UID:hejazi-trial-15@drhejazi.ir
 DTSTAMP:20261209T000000Z
 DTSTART;TZID=Asia/Tehran:20261219T160000
 DTEND;TZID=Asia/Tehran:20261219T163000
-SUMMARY:ریل آزمایشی · پست ۱۵
+SUMMARY:ریل آزمایشی · پست ۱۵: جرم گوش
 DESCRIPTION:انتشار ریل آزمایشی · شنبه ۲۸ آذر سا
  عت ۱۶:۰۰ به وقت تهران
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:۱۰ دقیقه تا انتشار · پست ۱۵
+DESCRIPTION:۱۰ دقیقه تا انتشار · پست ۱۵: جرم گوش
 TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
