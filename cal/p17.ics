@@ -19,12 +19,12 @@ UID:hejazi-trial-17@drhejazi.ir
 DTSTAMP:20261209T000000Z
 DTSTART;TZID=Asia/Tehran:20261220T130000
 DTEND;TZID=Asia/Tehran:20261220T133000
-SUMMARY:ریل آزمایشی · پست ۱۷
+SUMMARY:ریل آزمایشی · پست ۱۷: پرمویی
 DESCRIPTION:انتشار ریل آزمایشی · یکشنبه ۲۹ آذر 
  ساعت ۱۳:۰۰ به وقت تهران
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:۱۰ دقیقه تا انتشار · پست ۱۷
+DESCRIPTION:۱۰ دقیقه تا انتشار · پست ۱۷: پرمویی
 TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
