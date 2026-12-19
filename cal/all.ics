@@ -368,12 +368,12 @@ UID:hejazi-trial-25@drhejazi.ir
 DTSTAMP:20261209T000000Z
 DTSTART;TZID=Asia/Tehran:20261224T130000
 DTEND;TZID=Asia/Tehran:20261224T133000
-SUMMARY:ریل آزمایشی · پست ۲۵
+SUMMARY:ریل آزمایشی · پست ۲۵: واریس
 DESCRIPTION:انتشار ریل آزمایشی · پنجشنبه ۳ دی س
  اعت ۱۳:۰۰ به وقت تهران
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:۱۰ دقیقه تا انتشار · پست ۲۵
+DESCRIPTION:۱۰ دقیقه تا انتشار · پست ۲۵: واریس
 TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
