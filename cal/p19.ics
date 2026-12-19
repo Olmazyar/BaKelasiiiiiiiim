@@ -19,12 +19,12 @@ UID:hejazi-trial-19@drhejazi.ir
 DTSTAMP:20261209T000000Z
 DTSTART;TZID=Asia/Tehran:20261221T180000
 DTEND;TZID=Asia/Tehran:20261221T183000
-SUMMARY:ریل آزمایشی · پست ۱۹
+SUMMARY:ریل آزمایشی · پست ۱۹: پرش پلک
 DESCRIPTION:انتشار ریل آزمایشی · دوشنبه ۳۰ آذر 
  ساعت ۱۸:۰۰ به وقت تهران
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:۱۰ دقیقه تا انتشار · پست ۱۹
+DESCRIPTION:۱۰ دقیقه تا انتشار · پست ۱۹: پرش پلک
 TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
