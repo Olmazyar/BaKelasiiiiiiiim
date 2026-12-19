@@ -327,12 +327,13 @@ UID:hejazi-trial-22@drhejazi.ir
 DTSTAMP:20261209T000000Z
 DTSTART;TZID=Asia/Tehran:20261222T200000
 DTEND;TZID=Asia/Tehran:20261222T203000
-SUMMARY:ریل آزمایشی · پست ۲۲
+SUMMARY:ریل آزمایشی · پست ۲۲: خال قرمز
 DESCRIPTION:انتشار ریل آزمایشی · سه‌شنبه ۱ دی 
  ساعت ۲۰:۰۰ به وقت تهران
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:۱۰ دقیقه تا انتشار · پست ۲۲
+DESCRIPTION:۱۰ دقیقه تا انتشار · پست ۲۲: خال قرم
+ ز
 TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
