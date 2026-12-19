@@ -19,12 +19,13 @@ UID:hejazi-trial-23@drhejazi.ir
 DTSTAMP:20261209T000000Z
 DTSTART;TZID=Asia/Tehran:20261223T160000
 DTEND;TZID=Asia/Tehran:20261223T163000
-SUMMARY:ریل آزمایشی · پست ۲۳
+SUMMARY:ریل آزمایشی · پست ۲۳: پوکی استخوان
 DESCRIPTION:انتشار ریل آزمایشی · چهارشنبه ۲ دی 
  ساعت ۱۶:۰۰ به وقت تهران
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:۱۰ دقیقه تا انتشار · پست ۲۳
+DESCRIPTION:۱۰ دقیقه تا انتشار · پست ۲۳: پوکی اس
+ تخوان
 TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
