@@ -19,12 +19,13 @@ UID:hejazi-trial-27@drhejazi.ir
 DTSTAMP:20261209T000000Z
 DTSTART;TZID=Asia/Tehran:20261225T160000
 DTEND;TZID=Asia/Tehran:20261225T163000
-SUMMARY:ریل آزمایشی · پست ۲۷
+SUMMARY:ریل آزمایشی · پست ۲۷: داروی پوکی
 DESCRIPTION:انتشار ریل آزمایشی · جمعه ۴ دی ساعت
   ۱۶:۰۰ به وقت تهران
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:۱۰ دقیقه تا انتشار · پست ۲۷
+DESCRIPTION:۱۰ دقیقه تا انتشار · پست ۲۷: داروی پ
+ وکی
 TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
