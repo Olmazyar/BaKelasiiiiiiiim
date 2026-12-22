@@ -415,12 +415,13 @@ UID:hejazi-trial-28@drhejazi.ir
 DTSTAMP:20261209T000000Z
 DTSTART;TZID=Asia/Tehran:20261225T200000
 DTEND;TZID=Asia/Tehran:20261225T203000
-SUMMARY:ریل آزمایشی · پست ۲۸
+SUMMARY:ریل آزمایشی · پست ۲۸: پوکی بی‌صدا
 DESCRIPTION:انتشار ریل آزمایشی · جمعه ۴ دی ساعت
   ۲۰:۰۰ به وقت تهران
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:۱۰ دقیقه تا انتشار · پست ۲۸
+DESCRIPTION:۱۰ دقیقه تا انتشار · پست ۲۸: پوکی بی
+ ‌صدا
 TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
