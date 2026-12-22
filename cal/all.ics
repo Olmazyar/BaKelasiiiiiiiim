@@ -430,12 +430,13 @@ UID:hejazi-trial-29@drhejazi.ir
 DTSTAMP:20261209T000000Z
 DTSTART;TZID=Asia/Tehran:20261226T130000
 DTEND;TZID=Asia/Tehran:20261226T133000
-SUMMARY:ریل آزمایشی · پست ۲۹
+SUMMARY:ریل آزمایشی · پست ۲۹: کم‌خونی
 DESCRIPTION:انتشار ریل آزمایشی · شنبه ۵ دی ساعت
   ۱۳:۰۰ به وقت تهران
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:۱۰ دقیقه تا انتشار · پست ۲۹
+DESCRIPTION:۱۰ دقیقه تا انتشار · پست ۲۹: کم‌خون
+ ی
 TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
