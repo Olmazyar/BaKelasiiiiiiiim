@@ -386,12 +386,13 @@ UID:hejazi-trial-26@drhejazi.ir
 DTSTAMP:20261209T000000Z
 DTSTART;TZID=Asia/Tehran:20261224T180000
 DTEND;TZID=Asia/Tehran:20261224T183000
-SUMMARY:ریل آزمایشی · پست ۲۶
+SUMMARY:ریل آزمایشی · پست ۲۶: فریتین پایین
 DESCRIPTION:انتشار ریل آزمایشی · پنجشنبه ۳ دی س
  اعت ۱۸:۰۰ به وقت تهران
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:۱۰ دقیقه تا انتشار · پست ۲۶
+DESCRIPTION:۱۰ دقیقه تا انتشار · پست ۲۶: فریتین 
+ پایین
 TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
