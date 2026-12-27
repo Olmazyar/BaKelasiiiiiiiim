@@ -504,12 +504,12 @@ UID:hejazi-trial-34@drhejazi.ir
 DTSTAMP:20261209T000000Z
 DTSTART;TZID=Asia/Tehran:20261228T200000
 DTEND;TZID=Asia/Tehran:20261228T203000
-SUMMARY:ریل آزمایشی · پست ۳۴
+SUMMARY:ریل آزمایشی · پست ۳۴: تست پول
 DESCRIPTION:انتشار ریل آزمایشی · دوشنبه ۷ دی سا
  عت ۲۰:۰۰ به وقت تهران
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:۱۰ دقیقه تا انتشار · پست ۳۴
+DESCRIPTION:۱۰ دقیقه تا انتشار · پست ۳۴: تست پول
 TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
