@@ -19,12 +19,13 @@ UID:hejazi-trial-31@drhejazi.ir
 DTSTAMP:20261209T000000Z
 DTSTART;TZID=Asia/Tehran:20261227T180000
 DTEND;TZID=Asia/Tehran:20261227T183000
-SUMMARY:ریل آزمایشی · پست ۳۱
+SUMMARY:ریل آزمایشی · پست ۳۱: حوله‌ی بودار
 DESCRIPTION:انتشار ریل آزمایشی · یکشنبه ۶ دی سا
  عت ۱۸:۰۰ به وقت تهران
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:۱۰ دقیقه تا انتشار · پست ۳۱
+DESCRIPTION:۱۰ دقیقه تا انتشار · پست ۳۱: حوله‌ی
+  بودار
 TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
