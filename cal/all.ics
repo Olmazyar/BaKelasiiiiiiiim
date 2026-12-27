@@ -465,7 +465,8 @@ DESCRIPTION:انتشار ریل آزمایشی · یکشنبه ۶ دی سا
  عت ۱۸:۰۰ به وقت تهران
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:۱۰ دقیقه تا انتشار · پست ۳۱
+DESCRIPTION:۱۰ دقیقه تا انتشار · پست ۳۱: حوله‌ی
+  بودار
 TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
