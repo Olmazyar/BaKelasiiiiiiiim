@@ -533,12 +533,13 @@ UID:hejazi-trial-36@drhejazi.ir
 DTSTAMP:20261209T000000Z
 DTSTART;TZID=Asia/Tehran:20261229T220000
 DTEND;TZID=Asia/Tehran:20261229T223000
-SUMMARY:ریل آزمایشی · پست ۳۶
+SUMMARY:ریل آزمایشی · پست ۳۶: بوی مامان‌بزرگ
 DESCRIPTION:انتشار ریل آزمایشی · سه‌شنبه ۸ دی 
  ساعت ۲۲:۰۰ به وقت تهران
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:۱۰ دقیقه تا انتشار · پست ۳۶
+DESCRIPTION:۱۰ دقیقه تا انتشار · پست ۳۶: بوی مام
+ ان‌بزرگ
 TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
