@@ -19,12 +19,12 @@ UID:hejazi-trial-38@drhejazi.ir
 DTSTAMP:20261209T000000Z
 DTSTART;TZID=Asia/Tehran:20261230T180000
 DTEND;TZID=Asia/Tehran:20261230T183000
-SUMMARY:ریل آزمایشی · پست ۳۸
+SUMMARY:ریل آزمایشی · پست ۳۸: لبو
 DESCRIPTION:انتشار ریل آزمایشی · چهارشنبه ۹ دی 
  ساعت ۱۸:۰۰ به وقت تهران
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:۱۰ دقیقه تا انتشار · پست ۳۸
+DESCRIPTION:۱۰ دقیقه تا انتشار · پست ۳۸: لبو
 TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
