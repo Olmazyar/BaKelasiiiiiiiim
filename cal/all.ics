@@ -547,12 +547,12 @@ UID:hejazi-trial-37@drhejazi.ir
 DTSTAMP:20261209T000000Z
 DTSTART;TZID=Asia/Tehran:20261230T130000
 DTEND;TZID=Asia/Tehran:20261230T133000
-SUMMARY:ریل آزمایشی · پست ۳۷
+SUMMARY:ریل آزمایشی · پست ۳۷: بختک
 DESCRIPTION:انتشار ریل آزمایشی · چهارشنبه ۹ دی 
  ساعت ۱۳:۰۰ به وقت تهران
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:۱۰ دقیقه تا انتشار · پست ۳۷
+DESCRIPTION:۱۰ دقیقه تا انتشار · پست ۳۷: بختک
 TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
