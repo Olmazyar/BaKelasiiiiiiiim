@@ -19,12 +19,13 @@ UID:hejazi-trial-35@drhejazi.ir
 DTSTAMP:20261209T000000Z
 DTSTART;TZID=Asia/Tehran:20261229T160000
 DTEND;TZID=Asia/Tehran:20261229T163000
-SUMMARY:ریل آزمایشی · پست ۳۵
+SUMMARY:ریل آزمایشی · پست ۳۵: تقویم ناخن
 DESCRIPTION:انتشار ریل آزمایشی · سه‌شنبه ۸ دی 
  ساعت ۱۶:۰۰ به وقت تهران
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:۱۰ دقیقه تا انتشار · پست ۳۵
+DESCRIPTION:۱۰ دقیقه تا انتشار · پست ۳۵: تقویم ن
+ اخن
 TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
