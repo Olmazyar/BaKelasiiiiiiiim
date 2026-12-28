@@ -19,12 +19,12 @@ UID:hejazi-trial-39@drhejazi.ir
 DTSTAMP:20261209T000000Z
 DTSTART;TZID=Asia/Tehran:20261231T160000
 DTEND;TZID=Asia/Tehran:20261231T163000
-SUMMARY:ریل آزمایشی · پست ۳۹
+SUMMARY:ریل آزمایشی · پست ۳۹: کپک رب
 DESCRIPTION:انتشار ریل آزمایشی · پنجشنبه ۱۰ دی 
  ساعت ۱۶:۰۰ به وقت تهران
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:۱۰ دقیقه تا انتشار · پست ۳۹
+DESCRIPTION:۱۰ دقیقه تا انتشار · پست ۳۹: کپک رب
 TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
