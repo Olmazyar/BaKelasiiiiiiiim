@@ -590,12 +590,13 @@ UID:hejazi-trial-40@drhejazi.ir
 DTSTAMP:20261209T000000Z
 DTSTART;TZID=Asia/Tehran:20261231T200000
 DTEND;TZID=Asia/Tehran:20261231T203000
-SUMMARY:ریل آزمایشی · پست ۴۰
+SUMMARY:ریل آزمایشی · پست ۴۰: گردن تیره
 DESCRIPTION:انتشار ریل آزمایشی · پنجشنبه ۱۰ دی 
  ساعت ۲۰:۰۰ به وقت تهران
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:۱۰ دقیقه تا انتشار · پست ۴۰
+DESCRIPTION:۱۰ دقیقه تا انتشار · پست ۴۰: گردن تی
+ ره
 TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
