@@ -620,12 +620,12 @@ UID:hejazi-trial-42@drhejazi.ir
 DTSTAMP:20261209T000000Z
 DTSTART;TZID=Asia/Tehran:20270101T220000
 DTEND;TZID=Asia/Tehran:20270101T223000
-SUMMARY:ریل آزمایشی · پست ۴۲
+SUMMARY:ریل آزمایشی · پست ۴۲: قد بچه
 DESCRIPTION:انتشار ریل آزمایشی · جمعه ۱۱ دی ساع
  ت ۲۲:۰۰ به وقت تهران
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:۱۰ دقیقه تا انتشار · پست ۴۲
+DESCRIPTION:۱۰ دقیقه تا انتشار · پست ۴۲: قد بچه
 TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
