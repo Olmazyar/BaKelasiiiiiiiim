@@ -19,12 +19,13 @@ UID:hejazi-trial-41@drhejazi.ir
 DTSTAMP:20261209T000000Z
 DTSTART;TZID=Asia/Tehran:20270101T130000
 DTEND;TZID=Asia/Tehran:20270101T133000
-SUMMARY:ریل آزمایشی · پست ۴۱
+SUMMARY:ریل آزمایشی · پست ۴۱: سفیدی دندون
 DESCRIPTION:انتشار ریل آزمایشی · جمعه ۱۱ دی ساع
  ت ۱۳:۰۰ به وقت تهران
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:۱۰ دقیقه تا انتشار · پست ۴۱
+DESCRIPTION:۱۰ دقیقه تا انتشار · پست ۴۱: سفیدی د
+ ندون
 TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
