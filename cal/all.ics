@@ -634,12 +634,13 @@ UID:hejazi-trial-43@drhejazi.ir
 DTSTAMP:20261209T000000Z
 DTSTART;TZID=Asia/Tehran:20270102T180000
 DTEND;TZID=Asia/Tehran:20270102T183000
-SUMMARY:ریل آزمایشی · پست ۴۳
+SUMMARY:ریل آزمایشی · پست ۴۳: سوراخ بینی
 DESCRIPTION:انتشار ریل آزمایشی · شنبه ۱۲ دی ساع
  ت ۱۸:۰۰ به وقت تهران
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:۱۰ دقیقه تا انتشار · پست ۴۳
+DESCRIPTION:۱۰ دقیقه تا انتشار · پست ۴۳: سوراخ ب
+ ینی
 TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
